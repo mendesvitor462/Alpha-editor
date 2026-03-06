@@ -1,0 +1,41 @@
+Um editor de planilhas simples feito em Python que permite abrir, editar e salvar arquivos Excel (.xlsx)
+
+Funcionalidades
+
+✔ Abrir arquivos Excel (.xlsx)
+✔ Detectar automaticamente o cabeçalho da planilha
+✔ Editar células diretamente na tabela
+✔ Navegação entre células com teclado (setas, Enter, Tab)
+✔ Criar novas linhas automaticamente
+✔ Adicionar linhas manualmente
+✔ Excluir linhas selecionadas
+✔ Criar novas planilhas dentro do programa
+✔ Salvar alterações diretamente no arquivo Excel
+
+Interface
+
+A interface possui:
+
+Botão Carregar Excel
+
+Botão Criar Planilha
+
+Botão Adicionar Linha
+
+Botão Excluir Linha
+
+Botão Salvar Alterações
+
+Melhorias futuras
+
+Suporte a fórmulas estilo Excel
+
+Copiar e colar células
+
+Múltiplas abas
+
+Autosave
+
+Importação CSV
+
+Filtros e ordenação
